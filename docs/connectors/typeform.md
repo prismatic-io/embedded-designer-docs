@@ -68,6 +68,8 @@ To Generate a Personal Access Token:
 
 Receive webhook notifications from Typeform when responses are submitted to a specified form.
 
+> **Creates webhook:** This trigger configures a webhook in Typeform when your %INTEGRATION% is deployed.
+
 | Input                 | Comments                                                                                                      | Default |
 | --------------------- | ------------------------------------------------------------------------------------------------------------- | ------- |
 | Connection            |                                                                                                               |         |

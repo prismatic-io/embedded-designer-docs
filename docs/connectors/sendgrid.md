@@ -58,6 +58,8 @@ The API key is only displayed once upon creation. Store it securely. If the key 
 
 Receive event webhook notifications from SendGrid. Automatically creates and manages a webhook subscription when the instance is deployed, and removes the subscription when the instance is deleted.
 
+> **Creates webhook:** This trigger configures a webhook in SendGrid when your %INTEGRATION% is deployed.
+
 | Input         | Comments                                                                                              | Default                    |
 | ------------- | ----------------------------------------------------------------------------------------------------- | -------------------------- |
 | Connection    | The SendGrid connection to use.                                                                       |                            |

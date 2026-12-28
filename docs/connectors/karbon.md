@@ -45,6 +45,8 @@ Use these credentials in the connection.
 
 Get notified to this flow when a Karbon entity changes
 
+> **Creates webhook:** This trigger configures a webhook in Karbon when your %INTEGRATION% is deployed.
+
 | Input        | Comments                 | Default |
 | ------------ | ------------------------ | ------- |
 | Connection   |                          |         |

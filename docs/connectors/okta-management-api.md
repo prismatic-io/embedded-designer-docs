@@ -49,6 +49,8 @@ Authenticate using OAuth 2.0 Client Credentials with private_key_jwt method
 
 Receive event hooks from Okta when a specified event occurs.
 
+> **Creates webhook:** This trigger configures a webhook in Okta when your %INTEGRATION% is deployed.
+
 | Input                    | Comments                                                | Default         |
 | ------------------------ | ------------------------------------------------------- | --------------- |
 | Event Hook Items         | The list of event types to subscribe to.                | <code>[]</code> |
